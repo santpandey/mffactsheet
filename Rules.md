@@ -25,6 +25,12 @@
   code. For broad audits use `npx -y modern-web-guidance@latest
   legacy-scan .` (covers ~20% of guides with deterministic rules; verify
   each finding against its keep/drop criteria, don't force 0 findings).
+- **New visual design work** (new sections, cards, pages, or reshaping
+  existing UI — not maintenance tweaks): also consult the `frontend-design`
+  skill. Draft its design plan (color/type/layout/principles), critique it
+  for genericness, then build. The established design system in
+  `css/styles.css` (tokens, card/section patterns, Chart.js theme) wins for
+  work inside it — spend novelty only on genuinely new surfaces.
 
 ## Sync workflow
 
