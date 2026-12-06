@@ -58,10 +58,13 @@
 
 ## Monthly sync automation
 
-- `.github/workflows/sync-portfolios.yml` — runs twice a month (10th and
-  15th, 07:30 IST), syncing the last 3 months so backlogged factsheets
-  get backfilled (already-downloaded months skip). The second pass
-  catches AMCs that publish after SEBI's deadline. Commits to `main`
+- `.github/workflows/sync-portfolios.yml` — runs daily on days 1–15 of
+  each month (07:30 IST), syncing the last 3 months so backlogged
+  factsheets get backfilled. Daily cadence exists because some AMCs
+  delete the previous month's file on publish (Motilal's DAM) — files
+  with short live windows get captured. Fund-months whose extracted
+  JSON already exists in `data/` are skipped without probing the AMC
+  site (`json_exists`), so fully-synced days no-op. Commits to `main`
   only when `data/` changed; Netlify auto-deploys on push.
 - Extraction skips rewriting a JSON when only `extractedAt` would change,
   so scheduled re-extractions don't produce timestamp-only commits.

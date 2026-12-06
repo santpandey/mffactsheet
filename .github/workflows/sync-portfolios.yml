@@ -2,10 +2,15 @@ name: Sync monthly portfolios
 
 on:
   schedule:
-    - cron: "0 2 10 * *" # 07:30 IST on the 10th — previous month's factsheets are due by SEBI's deadline
-    - cron: "0 2 15 * *" # second pass on the 15th — catches AMCs that publish late
-    # Scheduled runs sync the last 3 months so backlogged factsheets get
-    # backfilled automatically; already-downloaded months are skipped.
+    # 07:30 IST, days 1-15 — poll daily through the publish window so each
+    # factsheet is captured as soon as it lands (some AMCs delete the
+    # previous month on publish, so a twice-monthly cadence can miss files
+    # with short live windows). Months whose JSON already exists in data/
+    # are skipped without probing the AMC site, so fully-synced days
+    # no-op: no downloads, no commits.
+    - cron: "0 2 1-15 * *"
+    # Each run syncs the last 3 months so backlogged factsheets get
+    # backfilled automatically.
   workflow_dispatch:
     inputs:
       year:

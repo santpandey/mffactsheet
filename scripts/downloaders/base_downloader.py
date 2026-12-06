@@ -36,6 +36,12 @@ MONTH_NAMES = [
 
 LOG_DIR = Path(__file__).parent.parent.parent / "logs"
 LOG_DIR.mkdir(exist_ok=True)
+ROOT_DIR = Path(__file__).parent.parent.parent
+
+# funds_config.py lives in scripts/ (one level up from downloaders/)
+_SCRIPTS_DIR = str(ROOT_DIR / "scripts")
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
 
 
 def get_target_month() -> Tuple[int, int]:
@@ -357,6 +363,33 @@ class BaseFundDownloader(ABC):
             return True
         return False
 
+    def json_exists(self, year: int, month: int) -> bool:
+        """
+        True when this fund-month's extracted JSON already exists in data/.
+
+        excel-data/ is ephemeral in CI (fresh clone each run), so
+        file_exists() alone can never skip there — every scheduled run
+        would re-probe and re-download every month. data/ is committed,
+        making this the durable "already synced" check: once a month is
+        extracted, subsequent runs skip it without hitting the AMC site.
+        """
+        try:
+            from funds_config import FUNDS
+        except ImportError:
+            return False
+        folder = self.DOWNLOAD_DIR.name
+        for cfg in FUNDS.values():
+            if Path(cfg["excel_folder"]).name == folder:
+                json_path = (
+                    ROOT_DIR / cfg["data_folder"]
+                    / f"{cfg['normalized_name']}-{MONTH_NAMES[month-1]}-{year}.json"
+                )
+                if json_path.exists():
+                    self.logger.info(f"Already extracted: {json_path.name}")
+                    return True
+                return False
+        return False
+
     def download(
         self,
         year: int,
@@ -380,6 +413,10 @@ class BaseFundDownloader(ABC):
 
         if not force and self.file_exists(year, month):
             self.logger.info("Skipping — file already downloaded.")
+            return True
+
+        if not force and self.json_exists(year, month):
+            self.logger.info("Skipping — extracted JSON already present.")
             return True
 
         self.DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
