@@ -1,0 +1,938 @@
+{
+  "fundName": "Parag Parikh Flexi Cap Fund",
+  "month": "November",
+  "year": 2026,
+  "extractedAt": "2026-12-09T14:31:14.415817",
+  "holdingsCount": 131,
+  "sectionCounts": {
+    "equity": 61,
+    "treps": 1,
+    "reit_invit": 3,
+    "mutual_fund_units": 1,
+    "commercial_paper": 12,
+    "certificate_of_deposit": 24,
+    "treasury_bill": 4,
+    "options": 1,
+    "futures": 23,
+    "net_receivable": 1
+  },
+  "holdings": [
+    {
+      "company": "HDFC Bank Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 8.59,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "ICICI Bank Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 6.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "ITC Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 5.83,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Power Grid Corporation of India Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 5.4,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bajaj Holdings & Investment Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 5.19,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Coal India Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 4.97,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Kotak Mahindra Bank Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 4.9,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Mahindra & Mahindra Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 4.36,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "HCL Technologies Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 4.14,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "DLF Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 3.87,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bharti Airtel Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 3.19,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Alphabet Inc A",
+      "instrumentType": "equity",
+      "percentOfNAV": 3.19,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Infosys Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 3.13,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Netflix Inc",
+      "instrumentType": "equity",
+      "percentOfNAV": 3.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Axis Bank Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.9,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "TRP_011226",
+      "instrumentType": "treps",
+      "percentOfNAV": 2.88,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Tata Consultancy Services Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.85,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Maruti Suzuki India Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.75,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Embassy Office Parks REIT",
+      "instrumentType": "reit_invit",
+      "percentOfNAV": 2.17,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Amazon Com Inc",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Knowledge Realty Trust",
+      "instrumentType": "reit_invit",
+      "percentOfNAV": 1.91,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Zydus Lifesciences Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.4,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Brookfield India Real Estate Trust",
+      "instrumentType": "reit_invit",
+      "percentOfNAV": 1.36,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Cipla Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.29,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Dr. Reddy's Laboratories Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.23,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Microsoft Corp",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.17,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Indraprastha Gas Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.16,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Petronet LNG Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.94,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Zydus Wellness Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.62,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Indian Energy Exchange Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.57,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Indus Towers Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.5,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "EID Parry India Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.49,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Mahanagar Gas Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.39,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Parag Parikh Liquid Fund- Direct Plan- Growth",
+      "instrumentType": "mutual_fund_units",
+      "percentOfNAV": 0.36,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Reliance Industries Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.3,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Export Import Bank of India (14/12/2026)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.28,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Narayana Hrudayalaya Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.25,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bajaj Finance Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.23,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Central Depository Services (India) Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.21,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "CIE Automotive India Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.19,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "AIA Engineering Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.17,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "National Bank For Agriculture and Rural Development (19/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.15,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Punjab National Bank (24/02/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.15,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Export Import Bank of India (10/12/2026)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.15,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "National Bank For Agriculture and Rural Development (14/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.14,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "182 Days Tbill (MD 08/04/2027)",
+      "instrumentType": "treasury_bill",
+      "percentOfNAV": 0.13,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "364 Days Tbill (MD 15/01/2027)",
+      "instrumentType": "treasury_bill",
+      "percentOfNAV": 0.13,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "CMS Info System Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.12,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Punjab National Bank (02/12/2026)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.12,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "ICICI Bank Limited (27/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.12,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Maharashtra Scooters Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.11,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "State Bank of India",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.09,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Canara Bank",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.09,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "National Bank For Agriculture and Rural Development (22/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.09,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "National Bank For Agriculture and Rural Development (28/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.09,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "ICRA Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.08,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.08,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Divi's Laboratories Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.08,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "364 Days Tbill (MD 16/09/2027)",
+      "instrumentType": "treasury_bill",
+      "percentOfNAV": 0.08,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Titan Company Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.07,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Kotak Mahindra Bank Limited (18/12/2026)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.07,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "364 Days Tbill (MD 01/07/2027)",
+      "instrumentType": "treasury_bill",
+      "percentOfNAV": 0.07,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "UltraTech Cement Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Canara Bank (18/12/2026)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Kotak Mahindra Bank Limited (08/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Punjab National Bank (15/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Union Bank of India (15/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Indian Bank (22/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "HDFC Bank Limited (22/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bank of Baroda (01/02/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bank of Baroda (04/02/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bank of Baroda (05/02/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Kotak Securities Limited (03/12/2026)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "ICICI Securities Limited (07/12/2026)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Indian Oil Corporation Limited (08/12/2026)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bharat Petroleum Corporation Limited (11/12/2026)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "ICICI Securities Limited (11/12/2026)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "National Bank For Agriculture and Rural Development (05/01/2027)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "REC Limited (20/01/2027)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Sundaram Finance Limited (17/08/2027)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Nesco Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.04,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Hindustan Unilever Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.04,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Oil & Natural Gas Corporation Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.04,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Hindalco Industries Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.04,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "TVS Motor Company Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.03,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "IndusInd Bank Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.03,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Union Bank of India (20/01/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.03,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Punjab National Bank (05/02/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.03,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Small Industries Dev Bank of India (11/06/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.03,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Hindustan Petroleum Corporation Limited (16/12/2026)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.03,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Tata Steel Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.02,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bank of Baroda (07/12/2026)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.02,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Union Bank of India (24/02/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.02,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Swaraj Engines Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Eicher Motors Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Hindustan Aeronautics Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bajaj Finserv Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "JSW Steel Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Canara Bank (29/06/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Axis Bank Limited (10/09/2027)",
+      "instrumentType": "certificate_of_deposit",
+      "percentOfNAV": 0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bajaj Finance Limited (27/08/2027)",
+      "instrumentType": "commercial_paper",
+      "percentOfNAV": 0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "NIFTY 21000 Call June 2027 Option",
+      "instrumentType": "options",
+      "percentOfNAV": 0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "IDFC First Bank Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Grasim Industries Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bharat Electronics Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Tata Consumer Products Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Ashok Leyland Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "IDFC First Bank Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": 0.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Grasim Industries Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": 0.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bharat Electronics Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": 0.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Tata Consumer Products Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": 0.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Ashok Leyland Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": 0.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Eicher Motors Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Hindustan Aeronautics Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bajaj Finserv Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "JSW Steel Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.01,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Tata Steel Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.02,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "TVS Motor Company Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.03,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "IndusInd Bank Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.03,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Hindustan Unilever Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.04,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Oil & Natural Gas Corporation Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.04,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Hindalco Industries Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.04,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "UltraTech Cement Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.06,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Titan Company Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.07,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.08,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Divi's Laboratories Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.08,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "State Bank of India December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.09,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Canara Bank December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.09,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Net Receivables / (Payables)",
+      "instrumentType": "net_receivable",
+      "percentOfNAV": -0.17,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bajaj Finance Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.23,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Reliance Industries Limited December 2026 Future",
+      "instrumentType": "futures",
+      "percentOfNAV": -0.3,
+      "shares": null,
+      "value": null
+    }
+  ]
+}

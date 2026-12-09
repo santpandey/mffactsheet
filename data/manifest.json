@@ -138,6 +138,11 @@
       "month": "October",
       "year": 2026,
       "filename": "HDFCMultiAssetAllocationFund-October-2026.json"
+    },
+    {
+      "month": "November",
+      "year": 2026,
+      "filename": "HDFCMultiAssetAllocationFund-November-2026.json"
     }
   ],
   "InvescoIndiaMulticapFund": [
@@ -353,6 +358,11 @@
       "month": "October",
       "year": 2026,
       "filename": "PPFASFlexiCapFund-October-2026.json"
+    },
+    {
+      "month": "November",
+      "year": 2026,
+      "filename": "PPFASFlexiCapFund-November-2026.json"
     }
   ],
   "QuantFlexiCapFund": [
@@ -536,6 +546,11 @@
       "month": "October",
       "year": 2026,
       "filename": "TrustMFSmallCapFund-October-2026.json"
+    },
+    {
+      "month": "November",
+      "year": 2026,
+      "filename": "TrustMFSmallCapFund-November-2026.json"
     }
   ]
 }

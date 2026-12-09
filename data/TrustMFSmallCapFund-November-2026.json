@@ -1,0 +1,539 @@
+{
+  "fundName": "TrustMF Small Cap Fund",
+  "month": "November",
+  "year": 2026,
+  "extractedAt": "2026-12-09T14:31:14.323579",
+  "holdingsCount": 75,
+  "sectionCounts": {
+    "treps": 1,
+    "equity": 73,
+    "net_receivable": 1
+  },
+  "holdings": [
+    {
+      "company": "TREPS 01-Dec-2026",
+      "instrumentType": "treps",
+      "percentOfNAV": 3.6,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Karur Vysya Bank Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.6,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "City Union Bank Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.53,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Jyoti CNC Automation Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.36,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Ather Energy Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.23,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Sansera Engineering Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.21,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "RBL Bank Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.14,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Acutaas Chemicals Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.1,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "PNB Housing Finance Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.08,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Navin Fluorine International Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Shadowfax Technologies Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 2.0,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Lenskart Solutions Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.98,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Gland Pharma Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.94,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Cemindia Projects Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.86,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Honasa Consumer Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.85,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "The Federal Bank Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.82,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Laurus Labs Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.82,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Multi Commodity Exchange of India Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.77,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Sona BLW Precision Forgings Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.77,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Aster DM Quality Care Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.69,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Coforge Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.62,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "VA Tech Wabag Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.55,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Persistent Systems Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.53,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Welspun Corp Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.52,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "S.J.S. Enterprises Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.5,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Dixon Technologies (India) Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.49,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Inox India Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.47,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Dhoot Transmission Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.46,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Sai Life Sciences Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.45,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Shaily Engineering Plastics Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.41,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Diamond Power Infra Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.4,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Billionbrains Garage Ventures Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.39,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "PhysicsWallah Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.38,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Paras Defence and Space Technologies Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.36,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "BSE Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.35,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "PTC Industries Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.35,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Zen Technologies Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.33,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Avalon Technologies Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.28,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Indo-MIM Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.27,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Syrma SGS Technology Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.26,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Nippon Life India Asset Management Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.26,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "The Indian Hotels Company Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.26,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Milky Mist Dairy Food Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.24,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Rentomojo Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.22,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Clean Max Enviro Energy Solutions Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.21,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Angel One Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.2,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Leela Palaces Hotels & Resorts Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.2,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Lumax Auto Technologies Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.18,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Data Patterns (India) Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.14,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Craftsman Automation Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.13,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Aditya Infotech Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.13,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Kanohar Electricals Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.12,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Radico Khaitan Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 1.12,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Bluestone Jewellery and Lifestyle Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.94,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Sudeep Pharma Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.92,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Senores Pharmaceuticals Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.92,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "SFC Environmental Technologies Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.87,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Neuland Laboratories Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.85,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Anand Rathi Wealth Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.83,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "SPR Auto Technologies Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.82,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Mphasis Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.77,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Wework India Management Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.75,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Manorama Industries Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.74,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Onesource Specialty Pharma Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.73,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Rubicon Research Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.73,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Redington Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.65,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Omnitech Engineering Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.64,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "One 97 Communications Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.63,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "TD Power Systems Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.59,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Sterlite Technologies Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.53,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Shilpa Medicare Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.48,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Vijaya Diagnostic Centre Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.48,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Sky Gold And Diamonds Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.38,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Karamtara Engineering Ltd.",
+      "instrumentType": "equity",
+      "percentOfNAV": 0.17,
+      "shares": null,
+      "value": null
+    },
+    {
+      "company": "Net Receivables / (Payables)",
+      "instrumentType": "net_receivable",
+      "percentOfNAV": -0.55,
+      "shares": null,
+      "value": null
+    }
+  ]
+}
