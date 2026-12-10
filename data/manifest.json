@@ -185,6 +185,11 @@
       "month": "October",
       "year": 2026,
       "filename": "InvescoIndiaMulticapFund-October-2026.json"
+    },
+    {
+      "month": "November",
+      "year": 2026,
+      "filename": "InvescoIndiaMulticapFund-November-2026.json"
     }
   ],
   "MiraeAssetLargeAndMidcapFund": [
@@ -227,6 +232,11 @@
       "month": "October",
       "year": 2026,
       "filename": "MiraeAssetLargeAndMidcapFund-October-2026.json"
+    },
+    {
+      "month": "November",
+      "year": 2026,
+      "filename": "MiraeAssetLargeAndMidcapFund-November-2026.json"
     }
   ],
   "MotilalOswalMidcapFund": [
