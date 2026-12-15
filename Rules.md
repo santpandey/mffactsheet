@@ -69,6 +69,10 @@
   (see DEPLOYMENT.md — migrated off Netlify in Dec 2026).
 - Extraction skips rewriting a JSON when only `extractedAt` would change,
   so scheduled re-extractions don't produce timestamp-only commits.
+- Extraction rejects a file whose positions are bit-identical to the
+  previous month's JSON (impossible for real market data — signature of an
+  AMC mis-uploading stale content, e.g. Quant Nov 2026). The JSON stays
+  unwritten so the next sync retries automatically.
 - Manual trigger: GitHub -> Actions -> "Sync monthly portfolios" ->
   "Run workflow" (optional year/month inputs).
 - The "Sync Data" button is localhost-only (sync_server.py on :8001);

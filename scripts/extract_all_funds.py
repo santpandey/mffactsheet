@@ -615,6 +615,39 @@ def find_holdings_in_dataframe(df):
     return holdings if len(holdings) >= 5 else None
 
 
+
+def is_stale_duplicate(holdings, data_folder, normalized_name, month, year):
+    """Detect AMC mis-uploads: a 'new' month whose positions are bit-identical
+    to the previous month's extracted JSON.
+
+    Market prices move every day, so real portfolio weights always drift at
+    least in the decimals — a 100% identical multiset of (company, weight)
+    across every row cannot be genuine month-end data. Quant served exactly
+    this in Dec 2026: their 'November' file was October's content re-uploaded
+    (TREPS 02-Nov inside, which would have matured before the stated
+    month-end), and the pipeline faithfully extracted the corruption.
+    """
+    month_num = MONTH_NUMBER[month]
+    prev_year, prev_num = (year - 1, 12) if month_num == 1 else (year, month_num - 1)
+    num_to_name = {v: k for k, v in MONTH_NUMBER.items()}
+    prev_name = num_to_name[prev_num]
+    prev_path = Path(data_folder) / f"{normalized_name}-{prev_name}-{prev_year}.json"
+    if not prev_path.exists():
+        return False  # no baseline — nothing to validate against
+    try:
+        prev = json.loads(prev_path.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return False
+
+    def signature(rows):
+        return sorted(
+            (h["company"].strip().lower(), round(h.get("percentOfNAV") or 0, 4))
+            for h in rows
+        )
+
+    return signature(prev.get("holdings", [])) == signature(holdings)
+
+
 def process_excel_file(filepath, fund_config):
     """Process a single Excel file and extract holdings"""
     print(f"\nProcessing: {filepath.name}")
@@ -683,6 +716,20 @@ def process_excel_file(filepath, fund_config):
 
         # Sort by percentage descending
         holdings.sort(key=lambda x: x["percentOfNAV"], reverse=True)
+
+        # Reject AMC mis-uploads where the file content is really last
+        # month's portfolio — extracting it would poison the diff views AND
+        # (via json_exists) block re-fetching the real file forever. Leaving
+        # the JSON unwritten means the next sync retries automatically.
+        if is_stale_duplicate(
+            holdings, fund_config["data_folder"],
+            fund_config["normalized_name"], month, year,
+        ):
+            print(f"  [REJECTED] {filepath.name}: holdings are bit-identical to")
+            print(f"  the previous month — the AMC almost certainly uploaded stale")
+            print(f"  content under this month's name. NOT writing JSON; the next")
+            print(f"  sync run will retry the download.")
+            return False
 
         section_counts = {}
         for h in holdings:
