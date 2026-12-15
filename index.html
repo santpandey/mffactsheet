@@ -82,6 +82,11 @@
           <span class="stat-label">Top 10 Concentration</span>
           <span class="stat-value" id="top10Concentration">-</span>
         </div>
+        <div class="stat-card">
+          <span class="stat-label">Equity Exposure</span>
+          <span class="stat-value" id="equityExposure">-</span>
+          <span class="stat-sub" id="equityExposureSub"></span>
+        </div>
       </div>
 
       <div class="delta-section" id="deltaSection" style="display: none">
@@ -239,6 +244,7 @@
         </div>
         <div class="chart-card full-width" id="deltaChartCard" style="display: none">
           <h2 id="deltaChartTitle">% of NAV Changes</h2>
+          <div class="cash-movement" id="cashMovement" style="display: none"></div>
           <div class="delta-charts">
             <div class="delta-chart-side">
               <h3>Top Increases &amp; New Entries</h3>
@@ -376,6 +382,23 @@
       </div>
     </dialog>
 
-    <script src="js/app-multi-fund.js?v=12"></script>
+    <!-- Shared TREPS toggletip target — every TREPS badge in the table points
+         here. Content is plain text/images, so it is the trigger's accessible
+         description per the interestfor wiring rules. -->
+    <div id="treps-help" popover="hint" role="tooltip" class="treps-tip">
+      <strong>TREPS is cash, not a stock.</strong>
+      <p>
+        Tri-Party Repo is overnight lending secured by government bonds — where
+        the fund parks money it has not yet invested. It earns close to the
+        RBI's repo rate and carries minimal risk.
+      </p>
+      <p>
+        A high TREPS share means less of your money is actually invested in
+        stocks. That is why TREPS is excluded from the top-holding and
+        concentration stats.
+      </p>
+    </div>
+
+    <script src="js/app-multi-fund.js?v=13"></script>
   </body>
 </html>

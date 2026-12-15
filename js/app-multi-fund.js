@@ -278,8 +278,11 @@ const TYPE_LABELS = {
 };
 
 // Broad buckets for the diff view's category filter. Anything not listed
-// (net_receivable, margin, mutual_fund_units, reit_invit, etf, aif, others)
-// falls under "other".
+// (mutual_fund_units, reit_invit, etf, aif, others) falls under "other".
+// "cash" is liquidity plumbing — overnight repo, settlement receivables,
+// margin money — never a strategic position, so it is excluded from the
+// allocation/concentration analytics (positionsOnly) even though the rows
+// still show in the table.
 const TYPE_CATEGORY = {
   stocks: new Set(["equity", "foreign_equity", "preference_shares"]),
   debt: new Set([
@@ -287,14 +290,13 @@ const TYPE_CATEGORY = {
     "corporate_bond",
     "government_bond",
     "securitized_debt",
-    "treasury_bill",
     "commercial_paper",
     "certificate_of_deposit",
     "commercial_bill",
     "money_market",
     "fixed_deposit",
-    "treps",
   ]),
+  cash: new Set(["treps", "treasury_bill", "net_receivable", "margin"]),
   derivatives: new Set(["futures", "options", "derivatives"]),
 };
 
@@ -302,11 +304,32 @@ const categoryOf = (type) =>
   Object.keys(TYPE_CATEGORY).find((c) => TYPE_CATEGORY[c].has(type)) ??
   "other";
 
+const isCashType = (instrumentType) =>
+  TYPE_CATEGORY.cash.has(instrumentType ?? "equity");
+
+// Real investment positions — cash-equivalent plumbing filtered out, sorted
+// by weight descending (factsheet order is usually sorted already, but the
+// stats/charts depend on it so we don't assume).
+const positionsOnly = (holdings) =>
+  holdings
+    .filter((h) => !isCashType(h.instrumentType))
+    .sort((a, b) => (b.percentOfNAV || 0) - (a.percentOfNAV || 0));
+
 function typeBadge(instrumentType) {
   const t = instrumentType ?? "equity";
-  return t === "equity"
-    ? ""
-    : ` <span class="type-badge">${TYPE_LABELS[t] || t}</span>`;
+  if (t === "equity") return "";
+  const badge = ` <span class="type-badge">${TYPE_LABELS[t] || t}</span>`;
+  if (t !== "treps") return badge;
+  // Toggletip: interestfor opens on hover/focus/long-press, popovertarget on
+  // click/tap/Enter. aria-expanded hand-authored here because every trigger
+  // is generated from this single template (kept in sync by the popover
+  // toggle listener further down).
+  return (
+    badge +
+    `<button type="button" class="info-toggle" interestfor="treps-help" ` +
+    `popovertarget="treps-help" popovertargetaction="show" ` +
+    `aria-label="What is TREPS?" aria-expanded="false">i</button>`
+  );
 }
 
 const truncate = (s, n) => (s.length > n ? `${s.slice(0, n)}...` : s);
@@ -320,18 +343,49 @@ function formatDelta(num) {
 }
 
 function updateStats(data) {
-  $("totalHoldings").textContent = data.holdings.length;
+  // Cash-equivalents (TREPS, settlement receivables, margin) are liquidity
+  // plumbing, not positions — counting them inflates diversification and
+  // concentration stats. Quant's "top holding" was literally TREPS at 15%.
+  const positions = positionsOnly(data.holdings);
+  $("totalHoldings").textContent = positions.length;
 
-  if (data.holdings.length > 0) {
-    const top = data.holdings[0];
+  if (positions.length > 0) {
+    const top = positions[0];
     $("topHolding").textContent =
       `${truncate(top.company, 20)} (${formatPercent(top.percentOfNAV)})`;
 
-    const top10Sum = data.holdings
+    const top10Sum = positions
       .slice(0, 10)
       .reduce((sum, h) => sum + (h.percentOfNAV || 0), 0);
     $("top10Concentration").textContent = formatPercent(top10Sum);
   }
+
+  // Share of NAV actually exposed to the stock market — cash equity PLUS
+  // equity futures. Quant-style funds hold index/stock futures backed by a
+  // TREPS cash leg; counting only cash equity would show ~81% for a fund that
+  // is really ~97% in the market. Options are excluded (not delta-one).
+  const EXPOSURE_TYPES = new Set(["stocks", "futures"]);
+  const equityExposure = data.holdings.reduce((sum, h) => {
+    const cat =
+      (h.instrumentType ?? "equity") === "futures"
+        ? "futures"
+        : categoryOf(h.instrumentType ?? "equity");
+    return EXPOSURE_TYPES.has(cat) ? sum + (h.percentOfNAV || 0) : sum;
+  }, 0);
+  $("equityExposure").textContent = formatPercent(equityExposure);
+  // "Parked in cash" = deliberately parked money only — TREPS, T-bills,
+  // margin. Settlement receivables/payables are noise (Quant's run to ±14%
+  // around futures settlement) and must not offset the deliberate number.
+  const PARKED_TYPES = new Set(["treps", "treasury_bill", "margin"]);
+  const cashShare = data.holdings.reduce(
+    (sum, h) =>
+      PARKED_TYPES.has(h.instrumentType ?? "equity")
+        ? sum + (h.percentOfNAV || 0)
+        : sum,
+    0,
+  );
+  $("equityExposureSub").textContent =
+    cashShare >= 0.5 ? `${cashShare.toFixed(1)}% parked in cash` : "";
 
   // Update fund name display
   $("currentFundName").textContent = FUNDS[currentFund].name;
@@ -393,7 +447,7 @@ function renderAllocationChart(data) {
   const ctx = document.getElementById("allocationChart").getContext("2d");
   if (allocationChart) allocationChart.destroy();
 
-  const top15 = data.holdings.slice(0, 15);
+  const top15 = positionsOnly(data.holdings).slice(0, 15);
   const max = top15[0]?.percentOfNAV || 1;
 
   allocationChart = new Chart(ctx, {
@@ -448,8 +502,9 @@ function renderPieChart(data) {
   const ctx = document.getElementById("pieChart").getContext("2d");
   if (pieChart) pieChart.destroy();
 
-  const top10 = data.holdings.slice(0, 10);
-  const othersSum = data.holdings
+  const positions = positionsOnly(data.holdings);
+  const top10 = positions.slice(0, 10);
+  const othersSum = positions
     .slice(10)
     .reduce((sum, h) => sum + (h.percentOfNAV || 0), 0);
   const top10Sum = top10.reduce((s, h) => s + (h.percentOfNAV || 0), 0);
@@ -730,15 +785,42 @@ function makeDeltaChart(canvasId, items) {
   });
 }
 
+// Cash-equivalent swings aren't stock picks — a TREPS spike means the manager
+// parked money overnight, not that they "bought" anything. They get a single
+// semantic callout instead of a bar in the movers charts.
+function renderCashMovement(delta) {
+  const el = $("cashMovement");
+  if (!el) return;
+  const net = delta.all
+    .filter((d) => isCashType(d.instrumentType))
+    .reduce((s, d) => s + d.navDelta, 0);
+  if (Math.abs(net) < 0.05) {
+    el.style.display = "none";
+    return;
+  }
+  const dir = net > 0 ? "rose" : "fell";
+  const meaning =
+    net > 0
+      ? "money undeployed this month — fresh inflows, a cautious stance, or cash backing derivatives positions"
+      : "cash being deployed into positions";
+  el.innerHTML =
+    `<span class="cash-movement-label">Cash ${dir} ${formatDelta(net)} of NAV</span>` +
+    `<span class="cash-movement-note">TREPS &amp; cash-equivalents — overnight parking, not investments. Here: ${meaning}. Excluded from the charts below.</span>`;
+  el.classList.toggle("cash-up", net > 0);
+  el.style.display = "";
+}
+
 function renderDeltaChart(delta) {
   const buys = delta.all
-    .filter((d) => d.navDelta > 0)
+    .filter((d) => d.navDelta > 0 && !isCashType(d.instrumentType))
     .sort((a, b) => b.navDelta - a.navDelta)
     .slice(0, 12);
   const sells = delta.all
-    .filter((d) => d.navDelta < 0)
+    .filter((d) => d.navDelta < 0 && !isCashType(d.instrumentType))
     .sort((a, b) => a.navDelta - b.navDelta)
     .slice(0, 12);
+
+  renderCashMovement(delta);
 
   if (deltaPosChart) {
     deltaPosChart.destroy();
@@ -812,8 +894,9 @@ function renderTable(
       '<optgroup label="By Category">' +
       '<option value="cat:stocks">Stocks</option>' +
       '<option value="cat:debt">Debt / Money Market</option>' +
+      '<option value="cat:cash">Cash & Equivalents</option>' +
       '<option value="cat:derivatives">Futures & Derivatives</option>' +
-      '<option value="cat:other">Other (Cash, MF Units, REITs)</option>' +
+      '<option value="cat:other">Other (MF Units, REITs)</option>' +
       "</optgroup>" +
       '<optgroup label="Specific Type">' +
       types
@@ -1999,5 +2082,63 @@ async function init() {
     `;
   }
 }
+
+// ---------------------------------------------------------------------------
+// TREPS toggletip machinery (popover="hint" + interest invokers)
+// Three layers, all conditional so modern browsers pay nothing:
+// 1. interestfor polyfill — hover/focus/long-press opening (FF/Safari lack it)
+// 2. popover polyfill — only for pre-2024 browsers without any popover support
+// 3. hint->auto swap — where popover exists but the "hint" value doesn't
+//    (Safari), a manual-mode fallback would never light-dismiss
+// Plus keeping aria-expanded in sync from the popover's own toggle events.
+// ---------------------------------------------------------------------------
+(function initToggletips() {
+  if (!("interestForElement" in HTMLButtonElement.prototype)) {
+    import("https://unpkg.com/interestfor@latest").catch(() => {});
+  }
+  if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
+    import("https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js").catch(
+      () => {},
+    );
+  }
+
+  const probe = document.createElement("div");
+  probe.popover = "hint";
+  if (probe.popover !== "hint") {
+    // Type must switch in beforetoggle — the browser reads it after that
+    // event, and changing an already-open popover's type closes it. The event
+    // doesn't bubble, hence the capture listener.
+    document.addEventListener(
+      "beforetoggle",
+      ({ target, newState }) => {
+        if (
+          newState === "open" &&
+          target.getAttribute?.("popover") === "hint" &&
+          document.querySelector(
+            `[popovertarget="${CSS.escape(target.id)}"]`,
+          )
+        ) {
+          target.popover = "auto";
+        }
+      },
+      true,
+    );
+  }
+
+  // aria-expanded mirrors the popover, which is the source of truth — it can
+  // close via Escape or light dismiss, and several badges share one hint.
+  // toggle doesn't bubble either, so this is a capture listener too.
+  document.addEventListener(
+    "toggle",
+    ({ target, newState }) => {
+      if (target.id !== "treps-help") return;
+      const expanded = newState === "open" ? "true" : "false";
+      document
+        .querySelectorAll('[popovertarget="treps-help"]')
+        .forEach((btn) => btn.setAttribute("aria-expanded", expanded));
+    },
+    true,
+  );
+})();
 
 document.addEventListener("DOMContentLoaded", init);
