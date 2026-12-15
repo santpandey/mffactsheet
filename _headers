@@ -1,0 +1,37 @@
+# Cloudflare Pages custom headers (migrated from netlify.toml).
+#
+# Design constraint: Cloudflare APPLIES EVERY matching rule and comma-joins a
+# header that appears in more than one of them. Cache-Control is therefore
+# never set in the catch-all block — each asset class gets exactly one rule,
+# so no response ever carries a comma-joined "max-age=X, max-age=Y" conflict.
+# Security headers live only in the catch-all for the same reason.
+#
+# X-XSS-Protection from the Netlify config is intentionally dropped: the
+# header is deprecated, removed from modern browsers, and its legacy behavior
+# could introduce vulnerabilities.
+#
+# SPA note: no _redirects file is needed on Pages — unmatched paths fall back
+# to /index.html automatically while real files (data/*.json etc.) are served
+# directly. A catch-all rewrite rule would BREAK that, because Pages applies
+# redirects even when a matching static asset exists.
+
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/
+  Cache-Control: public, max-age=3600
+
+/index.html
+  Cache-Control: public, max-age=3600
+
+/data/*.json
+  Cache-Control: public, max-age=300
+  Content-Type: application/json
+
+/css/*.css
+  Cache-Control: public, max-age=86400
+
+/js/*.js
+  Cache-Control: public, max-age=86400

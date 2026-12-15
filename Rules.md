@@ -65,7 +65,8 @@
   with short live windows get captured. Fund-months whose extracted
   JSON already exists in `data/` are skipped without probing the AMC
   site (`json_exists`), so fully-synced days no-op. Commits to `main`
-  only when `data/` changed; Netlify auto-deploys on push.
+  only when `data/` changed; Cloudflare Pages auto-deploys on push
+  (see DEPLOYMENT.md — migrated off Netlify in Dec 2026).
 - Extraction skips rewriting a JSON when only `extractedAt` would change,
   so scheduled re-extractions don't produce timestamp-only commits.
 - Manual trigger: GitHub -> Actions -> "Sync monthly portfolios" ->
